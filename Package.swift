@@ -17,13 +17,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EComIDNudgeScore",
-            url: "https://github.com/ecomid/public-apps-integrations/raw/3.0.5/Sources/EComIDNudgeScore.xcframework.zip",
-            checksum: "d4ab0b13bb640612b8e9a2ec954d8a1a54daf565ddf467a77af2b91287b0200e"
+            url: "https://github.com/ecomid/public-apps-integrations/raw/3.0.6/Sources/EComIDNudgeScore.xcframework.zip",
+            checksum: "89dedece2c7c434a56199f3af9d5f7832a429da2c97e4e19266e9538ee747843"
         ),
         .binaryTarget(
             name: "EComIDSizeFinder",
-            url: "https://github.com/ecomid/public-apps-integrations/raw/3.0.5/Sources/EComIDSizeFinder.xcframework.zip",
-            checksum: "161113e00a46c1149d808eba9b2dd0249a1214dc7faa1909f4d18fd29a7051b3"
+            url: "https://github.com/ecomid/public-apps-integrations/raw/3.0.6/Sources/EComIDSizeFinder.xcframework.zip",
+            checksum: "8d7e48515b6c7755bb3923e49e032d7e77f9a62600d45e75aed827d669f3e5ed"
         )
     ]
 )
