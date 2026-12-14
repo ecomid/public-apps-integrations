@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "EComIDIntegrationsPublic",
-    platforms: [.iOS(.v17)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "EComIDNudgeScore",
@@ -17,13 +17,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EComIDNudgeScore",
-            url: "https://github.com/ecomid/public-apps-integrations/raw/3.0.9/Sources/EComIDNudgeScore.xcframework.zip",
-            checksum: "440d407f6253cc63a7ac99bd6bd148830f5acb3f2fc567d4ddb497e2c338081a"
+            url: "https://github.com/ecomid/public-apps-integrations/raw/3.1.0/Sources/EComIDNudgeScore.xcframework.zip",
+            checksum: "66e5fc8e09d315fe673cba09b3e044e397810747766c8442abf9ea30d49b6170"
         ),
         .binaryTarget(
             name: "EComIDSizeFinder",
-            url: "https://github.com/ecomid/public-apps-integrations/raw/3.0.9/Sources/EComIDSizeFinder.xcframework.zip",
-            checksum: "3e6e21597bdb11a8ee704950416f7d585074cb889a8d6d0b14f66bc4fc4f9586"
+            url: "https://github.com/ecomid/public-apps-integrations/raw/3.1.0/Sources/EComIDSizeFinder.xcframework.zip",
+            checksum: "d685d60811da47e344e56ecf582e6cbd5642a9decffd8e3a0c4382a056a51f73"
         )
     ]
 )
